@@ -1,0 +1,187 @@
+body{
+
+font-family:Arial;
+background:#f4f4f4;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+
+}
+
+.card{
+
+background:white;
+padding:10px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+.card img{
+
+width:100%;
+height:120px;
+object-fit:cover;
+border-radius:10px;
+
+}
+
+/* CART PAGE */
+
+.cartContainer{
+width:450px;
+margin:auto;
+margin-top:40px;
+}
+
+.cartBox{
+display:flex;
+align-items:center;
+background:white;
+padding:12px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cartBox img{
+width:60px;
+height:60px;
+border-radius:8px;
+margin-right:15px;
+}
+
+.cartInfo{
+flex:1;
+}
+
+.cartInfo h4{
+margin:0;
+}
+
+.removeBtn{
+background:#ff4d4d;
+color:white;
+border:none;
+padding:6px 10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.total{
+font-size:20px;
+font-weight:bold;
+margin-top:15px;
+text-align:center;
+}
+
+.successPopup{
+
+position:fixed;
+bottom:20px;
+left:50%;
+transform:translateX(-50%);
+background:#00c853;
+color:white;
+padding:15px 30px;
+border-radius:10px;
+font-size:18px;
+animation:slideUp 0.5s;
+
+}
+
+@keyframes slideUp{
+
+from{bottom:-100px}
+to{bottom:20px}
+
+}
+
+.authBox{
+
+width:300px;
+margin:100px auto;
+padding:30px;
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
+display:flex;
+flex-direction:column;
+gap:10px;
+
+}
+
+.authBox input{
+
+padding:10px;
+border-radius:5px;
+border:1px solid gray;
+
+}
+
+.authBox button{
+
+padding:10px;
+background:#ff4d4d;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:#ff4d4d;
+color:white;
+
+}
+
+.navbar a{
+
+color:white;
+margin-left:20px;
+text-decoration:none;
+
+}
+
+.buyBtn{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+display:block;
+margin:15px auto;
+font-size:16px;
+}
+
+.buyBtn:hover{
+background:#1e7e34;
+}
+
+.payBtn{
+background:#ff9800;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+margin-top:15px;
+}
+
+.payBtn:hover{
+background:#e68900;
+}
